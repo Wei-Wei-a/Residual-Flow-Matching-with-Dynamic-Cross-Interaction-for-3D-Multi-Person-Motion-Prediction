@@ -1,3 +1,4 @@
+More results and pretrained checkpoint are coming soon. 
 This source tree contains only the 3DPW experiment:
 
 - `baseline_3dpw_new_arch/train_rc.py`: 3DPW with RC (Relative Coordinates).
