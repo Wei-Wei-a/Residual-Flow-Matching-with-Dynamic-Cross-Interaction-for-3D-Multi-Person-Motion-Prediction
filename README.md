@@ -104,3 +104,19 @@ The code reports the following metrics aligned with the 3DPW benchmark:
 Metrics are computed every `--save_every` iterations (default: 100).
 
 ---
+---
+## Cite
+
+This repository contains the official implementation of Residual Flow Matching with Dynamic Cross‑Interaction for 3D Multi‑Person Motion Prediction.
+If you find our code helpful for your research, please cite our paper:
+```
+@misc{wei2026residualflowmatchingdynamic,
+      title={Residual Flow Matching with Dynamic Cross-Interaction for 3D Multi-Person Motion Prediction}, 
+      author={Wei Wei and Yinyuan Zhao and Ruixuan Yu},
+      year={2026},
+      eprint={2608.03379},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2608.03379}, 
+}
+```
